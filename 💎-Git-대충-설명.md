@@ -21,7 +21,7 @@
 > 2. origin(원격저장소)에 있는 코드를 가져온다.
 > `$ git pull origin develop`
 > 2. feature 브랜치를 새로만든다.
-> $ git checkout -b feature/#1 test 
+>` $ git checkout -b feature/#1 test `
 
 <<코드 작업 진행>>
 
