@@ -1,17 +1,11 @@
 # 브랜치(Branch)
-> 1. master branch 
+> 1. master branch : 
 > 배포(Release) 이력을 관리하기 위해 사용. 즉, 배포 가능한 상태만을 관리한다.
-> 2. develop branch
+> 2. develop branch :
 > 아래에서 설명할 feature 브랜치들을 병합하는 브랜치
-> 3. feature branch
+> 3. feature branch :
 > 새로운 기능 개발 및 버그 수정이 필요할 때마다 ‘develop’ 브랜치로부터 분기한다. feature 브랜치에서의 작업은 기본적으로 공유할 필요가 없기 때문에, 자신의 로컬 저장소에서 관리한다.
 > 개발이 완료되면 ‘develop’ 브랜치로 병합(merge)하여 다른 사람들과 공유한다.
-
-> 1.‘develop’ 브랜치에서 새로운 기능에 대한 feature 브랜치를 분기한다.
-> 2. 새로운 기능에 대한 작업 수행한다.
-> 3. 작업이 끝나면 ‘develop’ 브랜치로 병합(merge)한다.
-> 4. 더 이상 필요하지 않은 feature 브랜치는 삭제한다.(??)
-> 5. 새로운 기능에 대한 ‘feature’ 브랜치를 중앙 원격 저장소에 올린다.(push)
 
 => 더 자세한 내용 : [블로그 링크](https://gmlwjd9405.github.io/2018/05/11/types-of-git-branch.html)
 
