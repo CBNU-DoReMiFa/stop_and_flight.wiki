@@ -15,7 +15,6 @@
 
 > 0. 개발해야 할 내용을 issue에 작성한다.
 >
->   (처음 로컬 저장소를 만들때는 git clone으로 만든다)
 > 1. 로컬 저장소에서 develop 브랜치로 이동한다. 
 > `$ git checkout develop`
 > 2. origin(원격저장소)에 있는 코드를 가져온다.
