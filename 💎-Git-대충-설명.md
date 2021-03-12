@@ -32,7 +32,7 @@ git pull   : 원격 저장소의 변경사항을 가져와 로컬에 병합한�
 > 4. 스테이징 영역에 파일 올리기 (꼭 변경한 파일을 하나하나 add하기! 충돌 방지를 위해서)   
 `$ git add mainactivity.java`   
 > 5. 작업한 코드를 remote repository에 저장한다.   
-`$ git commit -a -m "테스트 작업을 했어요"`   
+`$ git commit -m "테스트 작업을 했어요"`   
 > 6. push한다.   
 `$ git push -u origin feature/#1`_`test`   
 (-u는 branch 첫 사용일때)   
