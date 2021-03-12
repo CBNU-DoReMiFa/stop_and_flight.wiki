@@ -27,7 +27,7 @@
 > 3. 작업한 코드를 remote repository에 저장한다. 
 `$ git commit -a -m "테스트 작업을 했어요"`
 > 4. push한다.
-`$ git push -u origin feature/#1_test`
+`$ git push -u origin feature/#1`_`test`
 (-u는 branch 첫 사용일때)
 > 5. git hub에서 pull request를 작성한다.
 ```pull request에 개발한 내용을 자세히 적는다.
