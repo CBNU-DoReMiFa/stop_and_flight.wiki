@@ -39,7 +39,8 @@ git pull   : 원격 저장소의 변경사항을 가져와 로컬에 병합한�
 > 7. git hub에서 pull request를 작성한다.   
 ```pull request에 개발한 내용을 자세히 적는다.   
 GitHub 페이지에서 “Pull requests” 버튼을 누른 후, File changed 탭에서 변경 내용을 확인한다.   
-코드가 적절하면 Conversation 탭으로 이동하여 “Confirm merge”를 하면 중앙 원격 코드 베이스에 병합(merge)된다. (꼭 Develop branch에 MERGE 해주세요!)
+코드가 적절하면 Conversation 탭으로 이동하여 “Confirm merge”를 하면 중앙 원격 코드 베이스에 병합(merge)된다. 
+(꼭 Develop branch에 MERGE 해주세요!)
 병합 후 브랜치를 지워도 됩니다!  
 ```
 
