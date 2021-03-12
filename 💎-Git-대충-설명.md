@@ -19,20 +19,27 @@
 > `$ git checkout develop`
 > 2. origin(원격저장소)에 있는 코드를 가져온다.
 > `$ git pull origin develop`
-> 2. feature 브랜치를 새로만든다.
->` $ git checkout -b feature/#1 test `
 
-<<코드 작업 진행>>
+``` 
+(pull은 fetch+merge) 
+git fetch : 원격 저장소의 변경 사항(commit) 들을 로컬저장소로 가져온다. (commit 내역을 가져온다)
+git pull   : 원격 저장소의 변경사항을 가져와 로컬에 병합한다.
+``` 
 
-> 3. 작업한 코드를 remote repository에 저장한다. 
-`$ git commit -a -m "테스트 작업을 했어요"`
-> 4. push한다.
-`$ git push -u origin feature/#1`_`test`
-(-u는 branch 첫 사용일때)
-> 5. git hub에서 pull request를 작성한다.
-```pull request에 개발한 내용을 자세히 적는다.
-GitHub 페이지에서 “Pull requests” 버튼을 누른 후, File changed 탭에서 변경 내용을 확인한다.
-코드가 적절하면 Conversation 탭으로 이동하여 “Confirm merge”를 하면 중앙 원격 코드 베이스에 병합(merge)된다.
+> 3. feature 브랜치를 새로만든다.   
+>` $ git checkout -b feature/#1 test `   
+> <<코드 작업 진행>>    
+> 4. 스테이징 영역에 파일 올리기 (꼭 변경한 파일을 하나하나 add하기! 충돌 방지를 위해서)   
+`$ git add mainactivity.java`   
+> 5. 작업한 코드를 remote repository에 저장한다.   
+`$ git commit -a -m "테스트 작업을 했어요"`   
+> 6. push한다.   
+`$ git push -u origin feature/#1`_`test`   
+(-u는 branch 첫 사용일때)   
+> 7. git hub에서 pull request를 작성한다.   
+```pull request에 개발한 내용을 자세히 적는다.   
+GitHub 페이지에서 “Pull requests” 버튼을 누른 후, File changed 탭에서 변경 내용을 확인한다.   
+코드가 적절하면 Conversation 탭으로 이동하여 “Confirm merge”를 하면 중앙 원격 코드 베이스에 병합(merge)된다.   
 ```
 
 => [참고 블로그](https://gmlwjd9405.github.io/2017/10/27/how-to-collaborate-on-GitHub-1.html)
