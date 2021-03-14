@@ -23,7 +23,7 @@
 ``` 
 (pull은 fetch+merge) 
 git fetch : 원격 저장소의 변경 사항(commit) 들을 로컬저장소로 가져온다. (commit 내역을 가져온다)
-git pull   : 원격 저장소의 변경사항을 가져와 로컬에 병합한다.
+git merge   : 원격 저장소의 변경사항을 가져와 로컬에 병합한다.
 ``` 
 
 > 3. feature 브랜치를 새로만든다.   
