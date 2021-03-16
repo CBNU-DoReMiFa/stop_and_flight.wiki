@@ -27,7 +27,7 @@ git merge   : 원격 저장소의 변경사항을 가져와 로컬에 병합한�
 ``` 
 
 > 3. feature 브랜치를 새로만든다.   
->` $ git checkout -b feature/#1 test `   
+>` $ git checkout -b feature/#1`_`test `   
 
 **> <<코드 작업 진행>>    **
 
