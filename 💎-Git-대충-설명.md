@@ -28,7 +28,9 @@ git merge   : 원격 저장소의 변경사항을 가져와 로컬에 병합한�
 
 > 3. feature 브랜치를 새로만든다.   
 >` $ git checkout -b feature/#1 test `   
-> <<코드 작업 진행>>    
+
+**> <<코드 작업 진행>>    **
+
 > 4. 스테이징 영역에 파일 올리기 (꼭 변경한 파일을 하나하나 add하기! 충돌 방지를 위해서)   
 `$ git add mainactivity.java`   
 > 5. 작업한 코드를 remote repository에 저장한다.   
