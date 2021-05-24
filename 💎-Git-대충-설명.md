@@ -49,5 +49,5 @@ GitHub 페이지에서 “Pull requests” 버튼을 누른 후, File changed �
 => [참고 블로그](https://gmlwjd9405.github.io/2017/10/27/how-to-collaborate-on-GitHub-1.html)
 
 # 특정 브랜치만 클론을 받고 싶다!
- `git clone -b {branch_name} --single-branch {저장소 URL} `
+ `git clone -b {branch_name} --single-branch {저장소 URL} ` <br>
  ( ex - git clone -b develop --single-branch https://github.com/CBNU-DoReMiFa/stop_and_flight.git )
